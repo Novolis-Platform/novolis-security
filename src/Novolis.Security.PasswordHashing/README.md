@@ -44,5 +44,5 @@ Register `IPasswordHasher` via DI in ASP.NET Core hosts for credential stores.
 
 ## Support
 
-Pre-release (`2026.1.*` on GitHub Packages).
+Pre-release (`2027.0.*` on GitHub Packages).
 

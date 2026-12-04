@@ -26,4 +26,4 @@ This establishes an authenticated session. It is not an OAuth password grant.
 
 ## Support
 
-Pre-release (`2026.1.*` on GitHub Packages).
+Pre-release (`2027.0.*` on GitHub Packages).

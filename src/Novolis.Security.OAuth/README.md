@@ -35,4 +35,4 @@ Outbound API calls against this mint use `Novolis.Security.OAuth.Client` (`AddNo
 
 ## Support
 
-Pre-release (`2026.1.*` on GitHub Packages).
+Pre-release (`2027.0.*` on GitHub Packages).

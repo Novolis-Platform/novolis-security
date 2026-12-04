@@ -47,5 +47,5 @@ Passwords are never sent in full — only a SHA-1 prefix is transmitted per HIBP
 
 ## Support
 
-Pre-release (`2026.1.*` on GitHub Packages). Requires network access to `api.pwnedpasswords.com`.
+Pre-release (`2027.0.*` on GitHub Packages). Requires network access to `api.pwnedpasswords.com`.
 

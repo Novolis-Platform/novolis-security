@@ -1,6 +1,6 @@
 # Release
 
-This repository publishes with the org CalVer scheme (`2026.1.*`) via `merge.yml` to GitHub Packages when packages are packable.
+This repository publishes with the org CalVer scheme (`2027.0.*`) via `merge.yml` to GitHub Packages when packages are packable.
 
 These packages are a **token mint** and **tenant authorization framework**, not a commercial IdP. See [what-this-is.md](what-this-is.md).
 

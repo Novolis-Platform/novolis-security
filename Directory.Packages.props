@@ -17,12 +17,12 @@
     <PackageVersion Include="Microsoft.AspNetCore.Authentication.OpenIdConnect" Version="11.0.0" />
     <PackageVersion Include="Microsoft.AspNetCore.Mvc.Testing" Version="11.0.0" />
     <PackageVersion Include="TUnit" Version="1.75.0" />
-    <PackageVersion Include="Novolis.Testing.Logging" Version="2026.1.*" />
-    <PackageVersion Include="Novolis.Storage.Abstractions" Version="2026.1.*" />
-    <PackageVersion Include="Novolis.Storage.InMemory" Version="2026.1.*" />
-    <PackageVersion Include="Novolis.Storage.Json" Version="2026.1.*" />
-    <PackageVersion Include="Novolis.Storage.Sqlite" Version="2026.1.*" />
-    <PackageVersion Include="Novolis.Http.Client" Version="2026.1.*" />
+    <PackageVersion Include="Novolis.Testing.Logging" Version="2027.0.*" />
+    <PackageVersion Include="Novolis.Storage.Abstractions" Version="2027.0.*" />
+    <PackageVersion Include="Novolis.Storage.InMemory" Version="2027.0.*" />
+    <PackageVersion Include="Novolis.Storage.Json" Version="2027.0.*" />
+    <PackageVersion Include="Novolis.Storage.Sqlite" Version="2027.0.*" />
+    <PackageVersion Include="Novolis.Http.Client" Version="2027.0.*" />
     <PackageVersion Include="Microsoft.Extensions.Caching.Memory" Version="11.0.0" />
     <PackageVersion Include="Microsoft.Extensions.TimeProvider.Testing" Version="11.0.0" />
   </ItemGroup>
