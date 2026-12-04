@@ -2,7 +2,7 @@
 //
 //   dotnet run --file d:\novolis\novolis-security\tools\Rewrite-WordLists.cs
 
-#:property TargetFramework=net10.0
+#:property TargetFramework=net11.0
 #:property PublishAot=false
 #:property PackAsTool=false
 #:property ImplicitUsings=enable

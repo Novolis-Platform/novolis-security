@@ -14,7 +14,7 @@ Have I Been Pwned k-anonymity range API client for password breach checks.
 dotnet add package Novolis.Security.HaveIBeenPwned
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`), outbound HTTPS.
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`), outbound HTTPS.
 
 ## Quick start
 

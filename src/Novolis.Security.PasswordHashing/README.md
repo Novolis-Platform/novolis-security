@@ -14,7 +14,7 @@ PBKDF2 is gone. This package hashes passwords with **Argon2id** and stores a PHC
 dotnet add package Novolis.Security.PasswordHashing
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`).
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`).
 
 ## Quick start
 
