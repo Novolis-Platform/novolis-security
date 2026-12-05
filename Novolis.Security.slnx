@@ -17,6 +17,7 @@
     <Project Path="src/Novolis.Security.OAuth.Abstractions/Novolis.Security.OAuth.Abstractions.csproj" />
     <Project Path="src/Novolis.Security.OAuth/Novolis.Security.OAuth.csproj" />
     <Project Path="src/Novolis.Security.OAuth.AspNetCore/Novolis.Security.OAuth.AspNetCore.csproj" />
+    <Project Path="src/Novolis.Security.OAuth.Client/Novolis.Security.OAuth.Client.csproj" />
     <Project Path="src/Novolis.Security.OAuth.Storage/Novolis.Security.OAuth.Storage.csproj" />
     <Project Path="src/Novolis.Security.Authorization.Abstractions/Novolis.Security.Authorization.Abstractions.csproj" />
     <Project Path="src/Novolis.Security.Authorization/Novolis.Security.Authorization.csproj" />

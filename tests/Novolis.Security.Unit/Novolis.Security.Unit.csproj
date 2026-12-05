@@ -6,14 +6,10 @@
   <ItemGroup>
     <FrameworkReference Include="Microsoft.AspNetCore.App" />
     <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" />
-    <LibraryReference Include="Novolis.Testing.Logging" />
     <LibraryReference Include="Novolis.Storage.Abstractions" />
     <LibraryReference Include="Novolis.Storage.InMemory" />
     <PackageReference Include="TUnit" />
     <PackageReference Include="Microsoft.Extensions.TimeProvider.Testing" />
-  </ItemGroup>
-  <ItemGroup>
-    <Compile Remove="OAuthClientTests.cs" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\..\src\Novolis.Security.Cryptography\Novolis.Security.Cryptography.csproj" />
@@ -33,6 +29,7 @@
     <ProjectReference Include="..\..\src\Novolis.Security.OAuth.Abstractions\Novolis.Security.OAuth.Abstractions.csproj" />
     <ProjectReference Include="..\..\src\Novolis.Security.OAuth\Novolis.Security.OAuth.csproj" />
     <ProjectReference Include="..\..\src\Novolis.Security.OAuth.AspNetCore\Novolis.Security.OAuth.AspNetCore.csproj" />
+    <ProjectReference Include="..\..\src\Novolis.Security.OAuth.Client\Novolis.Security.OAuth.Client.csproj" />
     <ProjectReference Include="..\..\src\Novolis.Security.OAuth.Storage\Novolis.Security.OAuth.Storage.csproj" />
     <ProjectReference Include="..\..\src\Novolis.Security.Authorization.Abstractions\Novolis.Security.Authorization.Abstractions.csproj" />
     <ProjectReference Include="..\..\src\Novolis.Security.Authorization\Novolis.Security.Authorization.csproj" />
