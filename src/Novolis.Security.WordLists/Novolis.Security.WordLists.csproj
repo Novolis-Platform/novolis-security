@@ -1,1 +1,8 @@
-<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><IsPackable>false</IsPackable></PropertyGroup></Project>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <PackageId>Novolis.Security.WordLists</PackageId>
+    <Description>Word lists used to build passphrases and secrets.</Description>
+    <IsPackable>true</IsPackable>
+    <RootNamespace>Novolis.Security.WordLists</RootNamespace>
+  </PropertyGroup>
+</Project>

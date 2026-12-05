@@ -2,7 +2,11 @@
   "packages": {
     "Novolis.Security.Secrets": {
       "project": "src/Novolis.Security.Secrets/Novolis.Security.Secrets.csproj",
-      "paths": ["src/Novolis.Security.Secrets/**", "src/Novolis.Security.WordLists/**", "Novolis.Security.slnx"]
+      "paths": ["src/Novolis.Security.Secrets/**", "Novolis.Security.slnx"]
+    },
+    "Novolis.Security.WordLists": {
+      "project": "src/Novolis.Security.WordLists/Novolis.Security.WordLists.csproj",
+      "paths": ["src/Novolis.Security.WordLists/**", "Novolis.Security.slnx"]
     },
     "Novolis.Security.PasswordHashing": {
       "project": "src/Novolis.Security.PasswordHashing/Novolis.Security.PasswordHashing.csproj",
