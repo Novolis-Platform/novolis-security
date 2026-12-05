@@ -8,6 +8,12 @@
 
 Curated word lists for passphrase generation. Each list is a **process-wide singleton** `IEnumerable<string>` (`IReadOnlyList<string>`) so the words stay in memory after first load.
 
+## Install
+
+```bash
+dotnet add package Novolis.Security.WordLists
+```
+
 ## Quick start
 
 ```csharp
@@ -29,4 +35,4 @@ Typically consumed via `Novolis.Security.Secrets`. `Get()` factories that alloca
 
 ## Support
 
-Internal package (not published). Consumed by `Novolis.Security.Secrets`.
+Pre-release (`2027.0.*` on GitHub Packages). `Novolis.Security.Secrets` uses these lists to build passphrases.

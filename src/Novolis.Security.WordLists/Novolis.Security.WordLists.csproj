@@ -4,5 +4,6 @@
     <Description>Word lists used to build passphrases and secrets.</Description>
     <IsPackable>true</IsPackable>
     <RootNamespace>Novolis.Security.WordLists</RootNamespace>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
   </PropertyGroup>
 </Project>
